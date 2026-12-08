@@ -1,0 +1,26 @@
+PANDUAN MEMASANG PWA SIWAKA (GitHub Pages)
+==========================================
+
+Isi paket:
+  index.html      -> halaman pembungkus (splash + aplikasi SIWAKA)
+  manifest.json   -> identitas aplikasi (nama, warna, ikon)
+  sw.js           -> service worker (agar bisa dipasang di HP)
+  icons/          -> ikon SIWAKA berbagai ukuran
+
+A. UNGGAH KE GITHUB PAGES
+1. Buka github.com, masuk akun Anda.
+2. Klik "+" -> New repository. Nama: siwaka. Pilih Public. Klik Create repository.
+3. Klik "uploading an existing file", lalu seret SEMUA isi folder ini
+   (index.html, manifest.json, sw.js, PANDUAN.txt, dan folder icons) -> Commit changes.
+4. Buka Settings -> Pages. Source: Deploy from a branch, Branch: main, folder: / (root) -> Save.
+5. Tunggu 1-2 menit. Alamatnya: https://NAMA-AKUN-GITHUB.github.io/siwaka/
+
+B. MEMASANG DI HP
+Android (Chrome): buka alamat di atas -> ketuk "Pasang" yang muncul di bawah,
+  atau menu ⋮ -> "Instal aplikasi"/"Tambahkan ke layar utama".
+iPhone (Safari): buka alamat di atas -> tombol Bagikan -> "Tambah ke Layar Utama".
+
+C. JIKA LINK APLIKASI WEB BERUBAH
+Selama Anda memperbarui deployment lewat "Kelola deployment -> Edit -> Versi baru",
+link /exec tetap sama dan PWA tidak perlu diubah.
+Bila suatu saat membuat "Deployment baru", ganti APP_URL di index.html dengan link /exec yang baru.
